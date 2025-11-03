@@ -1,0 +1,315 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workbench progressCount="14" version="2.0">
+<workbenchAdvisor/>
+<window height="1039" maximized="true" width="974" x="693" y="0">
+<fastViewData fastViewLocation="1024"/>
+<perspectiveBar>
+<itemSize x="160"/>
+</perspectiveBar>
+<coolbarLayout locked="0">
+<coolItem id="group.file" itemType="typeGroupMarker"/>
+<coolItem id="org.eclipse.ui.workbench.file" itemType="typeToolBarContribution" x="99" y="22"/>
+<coolItem id="additions" itemType="typeGroupMarker"/>
+<coolItem id="com.tomato.devkit.toolbar" itemType="typeToolBarContribution" x="-1" y="-1"/>
+<coolItem id="org.eclipse.debug.ui.launchActionSet" itemType="typeToolBarContribution" x="53" y="22"/>
+<coolItem id="org.eclipse.search.searchActionSet" itemType="typeToolBarContribution" x="53" y="22"/>
+<coolItem id="group.nav" itemType="typeGroupMarker"/>
+<coolItem id="org.eclipse.ui.workbench.navigate" itemType="typeToolBarContribution" x="114" y="22"/>
+<coolItem id="group.editor" itemType="typeGroupMarker"/>
+<coolItem id="org.eclipse.ui.DefaultTextEditor" itemType="typePlaceholder" x="-1" y="-1"/>
+<coolItem id="group.help" itemType="typeGroupMarker"/>
+<coolItem id="org.eclipse.ui.workbench.help" itemType="typeToolBarContribution" x="-1" y="-1"/>
+</coolbarLayout>
+<page focus="true" label="작업공간 - eXERD">
+<editors>
+<editorArea activeWorkbook="DefaultEditorWorkbook">
+<info part="DefaultEditorWorkbook">
+<folder appearance="1" expanded="2">
+<presentation id="org.eclipse.ui.presentations.WorkbenchPresentationFactory">
+<part id="0"/>
+</presentation>
+</folder>
+</info>
+</editorArea>
+<editor activePart="true" focus="true" id="com.tomato.exerd.editor.DiagramEditor" name="4조erd.exerd" partName="4조erd.exerd" title="4조erd.exerd" tooltip="C:\Users\user\Downloads\OracleProject-main\4조erd.exerd" workbook="DefaultEditorWorkbook">
+<input factoryID="org.eclipse.ui.ide.FileStoreEditorInputFactory" uri="file:/C:/Users/user/Downloads/OracleProject-main/4조erd.exerd"/>
+</editor>
+</editors>
+<views>
+<view id="org.eclipse.ui.views.ResourceNavigator" partName="네비게이터">
+<viewState LINK_NAVIGATOR_TO_EDITOR="0" sorter="1">
+<filters>
+<filter element=".*" isEnabled="false"/>
+</filters>
+<expanded>
+<element path="/eXERD-Samples"/>
+</expanded>
+</viewState>
+</view>
+<view id="com.tomato.exerd.ui.views.thumbnail" partName="썸네일">
+<viewState/>
+</view>
+<view id="com.tomato.exerd.validate.ui.ValidateView" partName="검토">
+<viewState/>
+</view>
+<view id="com.tomato.exerd.modelview3.ModelView3" partName="모델">
+<viewState/>
+</view>
+<view id="org.eclipse.ui.console.ConsoleView" partName="콘솔">
+<viewState/>
+</view>
+<view id="com.tomato.exerd.ui.views.domain" partName="도메인">
+<viewState/>
+</view>
+<view id="org.eclipse.ui.views.ContentOutline" partName="아웃라인"/>
+<view id="org.eclipse.gef.ui.palette_view" partName="Palette">
+<viewState/>
+</view>
+</views>
+<perspectives activePart="com.tomato.exerd.editor.DiagramEditor" activePerspective="com.tomato.exerd.perspective.design">
+<perspective editorAreaTrimState="2" editorAreaVisible="1" fixed="0" version="0.016">
+<descriptor class="com.tomato.exerd.perspective.ExerdPerspectiveFactory" id="com.tomato.exerd.perspective.design" label="eXERD"/>
+<alwaysOnActionSet id="org.eclipse.ui.cheatsheets.actionSet"/>
+<alwaysOnActionSet id="org.eclipse.search.searchActionSet"/>
+<alwaysOnActionSet id="org.eclipse.ui.edit.text.actionSet.annotationNavigation"/>
+<alwaysOnActionSet id="org.eclipse.ui.edit.text.actionSet.navigation"/>
+<alwaysOnActionSet id="org.eclipse.ui.edit.text.actionSet.convertLineDelimitersTo"/>
+<alwaysOnActionSet id="org.eclipse.ui.externaltools.ExternalToolsSet"/>
+<alwaysOnActionSet id="org.eclipse.ui.actionSet.keyBindings"/>
+<alwaysOnActionSet id="org.eclipse.ui.actionSet.openFiles"/>
+<show_view_action id="org.eclipse.gef.ui.palette_view"/>
+<show_view_action id="com.tomato.exerd.ui.views.domain"/>
+<show_view_action id="org.eclipse.ui.views.ResourceNavigator"/>
+<show_view_action id="com.tomato.exerd.ui.views.thumbnail"/>
+<show_view_action id="com.tomato.exerd.modelview3.ModelView3"/>
+<show_view_action id="org.eclipse.ui.views.ContentOutline"/>
+<show_view_action id="org.eclipse.ui.console.ConsoleView"/>
+<show_view_action id="org.eclipse.ui.views.ProblemView"/>
+<new_wizard_action id="com.tomato.exerd.ui.wizards.newEXerdWizard"/>
+<new_wizard_action id="org.eclipse.ui.wizards.new.folder"/>
+<new_wizard_action id="org.eclipse.ui.wizards.new.file"/>
+<new_wizard_action id="com.tomato.exerd.erwin.import"/>
+<new_wizard_action id="com.tomato.exerd.ui.wizards.newEXerdWizardFromDatabase"/>
+<new_wizard_action id="com.tomato.exerd.term.ui.wizard.NewTermDictionaryWizard"/>
+<new_wizard_action id="com.tomato.exerd.xscript.ui.wizard.NewXScriptWizard"/>
+<view id="org.eclipse.ui.views.ResourceNavigator"/>
+<view id="org.eclipse.gef.ui.palette_view"/>
+<view id="com.tomato.exerd.ui.views.thumbnail"/>
+<view id="com.tomato.exerd.modelview3.ModelView3"/>
+<view id="org.eclipse.ui.views.ContentOutline"/>
+<view id="com.tomato.exerd.ui.views.domain"/>
+<view id="com.tomato.exerd.validate.ui.ValidateView"/>
+<view id="org.eclipse.ui.console.ConsoleView"/>
+<fastViewBars/>
+<layout>
+<mainWindow>
+<info folder="true" part="leftFolder">
+<folder activePageID="org.eclipse.ui.views.ResourceNavigator" appearance="2" expanded="2">
+<page content="org.eclipse.ui.views.ResourceNavigator" label="네비게이터"/>
+<presentation id="org.eclipse.ui.presentations.WorkbenchPresentationFactory">
+<part id="0"/>
+</presentation>
+</folder>
+</info>
+<info folder="true" part="org.eclipse.ui.internal.ViewStack@b0fcd5" ratio="0.75" ratioLeft="750" ratioRight="250" relationship="2" relative="leftFolder">
+<folder appearance="2" expanded="2">
+<page content="org.eclipse.help.ui.HelpView" label="LabelNotFound"/>
+<page content="org.eclipse.ui.internal.introview" label="LabelNotFound"/>
+<page content="org.eclipse.ui.cheatsheets.views.CheatSheetView" label="LabelNotFound"/>
+<presentation id="org.eclipse.ui.presentations.WorkbenchPresentationFactory"/>
+</folder>
+</info>
+<info part="org.eclipse.ui.editorss" ratio="0.17529039" ratioLeft="166" ratioRight="781" relationship="2" relative="leftFolder"/>
+<info folder="true" part="org.eclipse.ui.internal.ViewStack@1f2f577" ratio="0.8637532" ratioLeft="672" ratioRight="106" relationship="2" relative="org.eclipse.ui.editorss">
+<folder activePageID="com.tomato.exerd.ui.views.thumbnail" appearance="2" expanded="2">
+<page content="com.tomato.exerd.ui.views.thumbnail" label="썸네일"/>
+<presentation id="org.eclipse.ui.presentations.WorkbenchPresentationFactory">
+<part id="0"/>
+</presentation>
+</folder>
+</info>
+<info folder="true" part="rightFolder" ratio="0.249226" ratioLeft="161" ratioRight="485" relationship="4" relative="org.eclipse.ui.internal.ViewStack@1f2f577">
+<folder activePageID="com.tomato.exerd.modelview3.ModelView3" appearance="2" expanded="2">
+<page content="com.tomato.exerd.modelview3.ModelView3" label="모델"/>
+<page content="org.eclipse.ui.views.ContentOutline" label="아웃라인"/>
+<presentation id="org.eclipse.ui.presentations.WorkbenchPresentationFactory">
+<part id="0"/>
+<part id="1"/>
+</presentation>
+</folder>
+</info>
+<info folder="true" part="bottomFolder" ratio="0.8602384" ratioLeft="794" ratioRight="129" relationship="4" relative="org.eclipse.ui.editorss">
+<folder appearance="2" expanded="2">
+<page content="com.tomato.exerd.xscript.ScriptView" label="LabelNotFound"/>
+<presentation id="org.eclipse.ui.presentations.WorkbenchPresentationFactory"/>
+</folder>
+</info>
+<info folder="true" part="org.eclipse.ui.internal.ViewStack@ea704c" ratio="0.74946004" ratioLeft="694" ratioRight="232" relationship="4" relative="org.eclipse.ui.editorss">
+<folder activePageID="com.tomato.exerd.ui.views.domain" appearance="2" expanded="2">
+<page content="com.tomato.exerd.ui.views.domain" label="도메인"/>
+<page content="com.tomato.exerd.validate.ui.ValidateView" label="검토"/>
+<page content="org.eclipse.ui.console.ConsoleView" label="콘솔"/>
+<presentation id="org.eclipse.ui.presentations.WorkbenchPresentationFactory">
+<part id="0"/>
+<part id="1"/>
+<part id="2"/>
+</presentation>
+</folder>
+</info>
+<info folder="true" part="org.eclipse.ui.internal.ViewStack@11df6e3" ratio="0.2987616" ratioLeft="193" ratioRight="453" relationship="4" relative="leftFolder">
+<folder activePageID="org.eclipse.gef.ui.palette_view" appearance="2" expanded="2">
+<page content="org.eclipse.gef.ui.palette_view" label="Palette"/>
+<presentation id="org.eclipse.ui.presentations.WorkbenchPresentationFactory">
+<part id="0"/>
+</presentation>
+</folder>
+</info>
+</mainWindow>
+</layout>
+</perspective>
+</perspectives>
+<workingSets/>
+<navigationHistory>
+<editors>
+<editor factoryID="org.eclipse.ui.part.FileEditorInputFactory" id="com.tomato.exerd.editor.DiagramEditor" path="/eXERD-Samples/pos.exerd"/>
+<editor factoryID="org.eclipse.ui.part.FileEditorInputFactory" id="com.tomato.exerd.editor.DiagramEditor" path="/eXERD-Samples/study.exerd"/>
+<editor factoryID="org.eclipse.ui.part.FileEditorInputFactory" id="com.tomato.exerd.editor.DiagramEditor" path="/eXERD-Samples/비디오.exerd"/>
+<editor factoryID="org.eclipse.ui.part.FileEditorInputFactory" id="com.tomato.exerd.editor.DiagramEditor" path="/eXERD-Samples/pos.exerd"/>
+<editor factoryID="org.eclipse.ui.part.FileEditorInputFactory" id="com.tomato.exerd.editor.DiagramEditor" path="/eXERD-Samples/비디오2.exerd"/>
+<editor factoryID="org.eclipse.ui.part.FileEditorInputFactory" id="com.tomato.exerd.editor.DiagramEditor" path="/eXERD-Samples/성적.exerd"/>
+<editor factoryID="org.eclipse.ui.ide.FileStoreEditorInputFactory" id="com.tomato.exerd.editor.DiagramEditor" uri="file:/C:/Users/user/Downloads/3조_논리모델링.exerd"/>
+<editor factoryID="org.eclipse.ui.ide.FileStoreEditorInputFactory" id="com.tomato.exerd.editor.DiagramEditor" uri="file:/C:/Users/user/Downloads/3조_논리모델링_쑤정.exerd"/>
+<editor factoryID="org.eclipse.ui.part.FileEditorInputFactory" id="com.tomato.exerd.editor.DiagramEditor" path="/eXERD-Samples/3조_논리모델링_쑤정 (1).exerd"/>
+<editor factoryID="org.eclipse.ui.part.FileEditorInputFactory" id="com.tomato.exerd.editor.DiagramEditor" path="/eXERD-Samples/copy_of_3조_논리모델링_구윤.exerd"/>
+<editor factoryID="org.eclipse.ui.part.FileEditorInputFactory" id="com.tomato.exerd.editor.DiagramEditor" path="/eXERD-Samples/비디오.exerd"/>
+<editor factoryID="org.eclipse.ui.ide.FileStoreEditorInputFactory" id="com.tomato.exerd.editor.DiagramEditor" uri="file:/C:/Users/user/Downloads/3조_논리모델링_합본.exerd"/>
+<editor factoryID="org.eclipse.ui.part.FileEditorInputFactory" id="com.tomato.exerd.editor.DiagramEditor" path="/eXERD-Samples/비디오2.exerd"/>
+<editor factoryID="org.eclipse.ui.ide.FileStoreEditorInputFactory" id="com.tomato.exerd.editor.DiagramEditor" uri="file:/C:/Users/user/Downloads/3조_논리모델링_보영(영화).exerd"/>
+<editor factoryID="org.eclipse.ui.ide.FileStoreEditorInputFactory" id="com.tomato.exerd.editor.DiagramEditor" uri="file:/C:/Users/user/Downloads/3조_논리모델링_구윤수정.exerd"/>
+<editor factoryID="org.eclipse.ui.ide.FileStoreEditorInputFactory" id="com.tomato.exerd.editor.DiagramEditor" uri="file:/C:/Users/user/Downloads/3조_논리모델링_구윤%20(2).exerd"/>
+<editor factoryID="org.eclipse.ui.ide.FileStoreEditorInputFactory" id="com.tomato.exerd.editor.DiagramEditor" uri="file:/C:/Users/user/Downloads/3조_논리모델링_구윤.exerd"/>
+<editor factoryID="org.eclipse.ui.ide.FileStoreEditorInputFactory" id="com.tomato.exerd.editor.DiagramEditor" uri="file:/C:/Users/user/Downloads/3조_논리모델링_합본.exerd"/>
+<editor factoryID="org.eclipse.ui.part.FileEditorInputFactory" id="com.tomato.exerd.editor.DiagramEditor" path="/eXERD-Samples/비디오2.exerd"/>
+<editor factoryID="org.eclipse.ui.ide.FileStoreEditorInputFactory" id="com.tomato.exerd.editor.DiagramEditor" uri="file:/C:/Users/user/Downloads/3조_논리모델링_보영(영화).exerd"/>
+<editor factoryID="org.eclipse.ui.ide.FileStoreEditorInputFactory" id="com.tomato.exerd.editor.DiagramEditor" uri="file:/C:/Users/user/Downloads/3조_논리모델링_최종.exerd"/>
+<editor factoryID="org.eclipse.ui.ide.FileStoreEditorInputFactory" id="com.tomato.exerd.editor.DiagramEditor" uri="file:/C:/Users/user/Downloads/3조_논리모델링_최종3.exerd"/>
+<editor factoryID="org.eclipse.ui.ide.FileStoreEditorInputFactory" id="com.tomato.exerd.editor.DiagramEditor" uri="file:/C:/code/oracle/semiproject/3조_논리모델링_합본.exerd"/>
+<editor factoryID="org.eclipse.ui.part.FileEditorInputFactory" id="com.tomato.exerd.editor.DiagramEditor" path="/eXERD-Samples/3조_논리모델링_쑤정 (1).exerd"/>
+<editor factoryID="org.eclipse.ui.ide.FileStoreEditorInputFactory" id="com.tomato.exerd.editor.DiagramEditor" uri="file:/C:/Users/user/Downloads/3조_물리모델링(최종).exerd"/>
+<editor factoryID="org.eclipse.ui.part.FileEditorInputFactory" id="com.tomato.exerd.editor.DiagramEditor" path="/eXERD-Samples/png파일"/>
+<editor factoryID="org.eclipse.ui.part.FileEditorInputFactory" id="com.tomato.exerd.editor.DiagramEditor" path="/eXERD-Samples/3조_물리모델링"/>
+<editor factoryID="org.eclipse.ui.part.FileEditorInputFactory" id="org.eclipse.ui.DefaultTextEditor" path="/eXERD-Samples/3조_논리모델링1"/>
+<editor factoryID="org.eclipse.ui.part.FileEditorInputFactory" id="com.tomato.exerd.editor.DiagramEditor" path="/eXERD-Samples/3조_논리모델링"/>
+<editor factoryID="org.eclipse.ui.ide.FileStoreEditorInputFactory" id="com.tomato.exerd.editor.DiagramEditor" uri="file:/C:/Users/user/Downloads/OracleProject-main/4조erd.exerd"/>
+</editors>
+<item historyLabel="pos.exerd" index="0"/>
+<item historyLabel="study.exerd" index="1"/>
+<item historyLabel="비디오.exerd" index="2"/>
+<item historyLabel="study.exerd" index="1"/>
+<item historyLabel="pos.exerd" index="3"/>
+<item historyLabel="비디오.exerd" index="2"/>
+<item historyLabel="비디오2.exerd" index="4"/>
+<item historyLabel="성적.exerd" index="5"/>
+<item historyLabel="비디오2.exerd" index="4"/>
+<item historyLabel="성적.exerd" index="5"/>
+<item historyLabel="3조_논리모델링.exerd" index="6"/>
+<item historyLabel="3조_논리모델링_쑤정.exerd" index="7"/>
+<item historyLabel="3조_논리모델링.exerd" index="6"/>
+<item historyLabel="3조_논리모델링_쑤정 (1).exerd" index="8"/>
+<item historyLabel="copy_of_3조_논리모델링_구윤.exerd" index="9"/>
+<item historyLabel="3조_논리모델링_쑤정 (1).exerd" index="8"/>
+<item historyLabel="비디오.exerd" index="10"/>
+<item historyLabel="3조_논리모델링_합본.exerd" index="11"/>
+<item historyLabel="비디오2.exerd" index="12"/>
+<item historyLabel="3조_논리모델링_보영(영화).exerd" index="13"/>
+<item historyLabel="3조_논리모델링_구윤수정.exerd" index="14"/>
+<item historyLabel="3조_논리모델링_구윤 (2).exerd" index="15"/>
+<item historyLabel="3조_논리모델링_구윤수정.exerd(읽기 전용)" index="14"/>
+<item historyLabel="3조_논리모델링_구윤.exerd" index="16"/>
+<item historyLabel="3조_논리모델링_구윤수정.exerd(읽기 전용)" index="14"/>
+<item historyLabel="3조_논리모델링_합본.exerd" index="17"/>
+<item historyLabel="비디오2.exerd" index="18"/>
+<item historyLabel="3조_논리모델링_보영(영화).exerd" index="19"/>
+<item historyLabel="3조_논리모델링_구윤수정.exerd" index="14"/>
+<item historyLabel="3조_논리모델링_최종.exerd" index="20"/>
+<item historyLabel="3조_논리모델링_최종3.exerd" index="21"/>
+<item historyLabel="3조_논리모델링_합본.exerd" index="22"/>
+<item historyLabel="3조_논리모델링_최종3.exerd" index="21"/>
+<item historyLabel="3조_논리모델링_쑤정 (1).exerd" index="23"/>
+<item historyLabel="3조_논리모델링_최종3.exerd" index="21"/>
+<item historyLabel="3조_물리모델링(최종).exerd" index="24"/>
+<item historyLabel="3조_논리모델링_최종3.exerd" index="25"/>
+<item historyLabel="3조_물리모델링(최종).exerd" index="26"/>
+<item historyLabel="3조_논리모델링_최종3.exerd" index="25"/>
+<item historyLabel="3조_물리모델링(최종).exerd" index="26"/>
+<item historyLabel="3조_논리모델링_최종3.exerd" index="25"/>
+<item historyLabel="3조_물리모델링(최종).exerd" index="26"/>
+<item historyLabel="3조_논리모델링1" index="27">
+<position/>
+</item>
+<item historyLabel="3조_물리모델링(최종).exerd" index="28"/>
+<item active="true" historyLabel="4조erd.exerd" index="29"/>
+</navigationHistory>
+<input factoryID="org.eclipse.ui.internal.model.ResourceFactory" path="/" type="8"/>
+</page>
+<workbenchWindowAdvisor/>
+<actionBarAdvisor/>
+<trimLayout>
+<trimArea IMemento.internal.id="128">
+<trimItem IMemento.internal.id="org.eclipse.ui.internal.WorkbenchWindow.topBar"/>
+</trimArea>
+<trimArea IMemento.internal.id="1024">
+<trimItem IMemento.internal.id="org.eclise.ui.internal.FastViewBar"/>
+<trimItem IMemento.internal.id="org.eclipse.jface.action.StatusLineManager"/>
+<trimItem IMemento.internal.id="org.eclipse.ui.internal.progress.ProgressRegion"/>
+</trimArea>
+</trimLayout>
+</window>
+<mruList>
+<file factoryID="org.eclipse.ui.ide.FileStoreEditorInputFactory" id="com.tomato.exerd.editor.DiagramEditor" name="4조erd.exerd" tooltip="C:\Users\user\Downloads\OracleProject-main\4조erd.exerd">
+<persistable uri="file:/C:/Users/user/Downloads/OracleProject-main/4조erd.exerd"/>
+</file>
+<file factoryID="org.eclipse.ui.part.FileEditorInputFactory" id="org.eclipse.ui.DefaultTextEditor" name="3조_논리모델링1" tooltip="eXERD-Samples/3조_논리모델링1">
+<persistable path="/eXERD-Samples/3조_논리모델링1"/>
+</file>
+<file factoryID="org.eclipse.ui.ide.FileStoreEditorInputFactory" id="com.tomato.exerd.editor.DiagramEditor" name="3조_물리모델링(최종).exerd" tooltip="C:\Users\user\Downloads\3조_물리모델링(최종).exerd">
+<persistable uri="file:/C:/Users/user/Downloads/3조_물리모델링(최종).exerd"/>
+</file>
+<file factoryID="org.eclipse.ui.ide.FileStoreEditorInputFactory" id="com.tomato.exerd.editor.DiagramEditor" name="3조_논리모델링_최종3.exerd" tooltip="C:\Users\user\Downloads\3조_논리모델링_최종3.exerd">
+<persistable uri="file:/C:/Users/user/Downloads/3조_논리모델링_최종3.exerd"/>
+</file>
+<file factoryID="org.eclipse.ui.ide.FileStoreEditorInputFactory" id="com.tomato.exerd.editor.DiagramEditor" name="3조_논리모델링_합본.exerd" tooltip="C:\code\oracle\semiproject\3조_논리모델링_합본.exerd">
+<persistable uri="file:/C:/code/oracle/semiproject/3조_논리모델링_합본.exerd"/>
+</file>
+<file factoryID="org.eclipse.ui.ide.FileStoreEditorInputFactory" id="com.tomato.exerd.editor.DiagramEditor" name="3조_논리모델링_최종.exerd" tooltip="C:\Users\user\Downloads\3조_논리모델링_최종.exerd">
+<persistable uri="file:/C:/Users/user/Downloads/3조_논리모델링_최종.exerd"/>
+</file>
+<file factoryID="org.eclipse.ui.ide.FileStoreEditorInputFactory" id="com.tomato.exerd.editor.DiagramEditor" name="3조_논리모델링_구윤수정.exerd" tooltip="C:\Users\user\Downloads\3조_논리모델링_구윤수정.exerd">
+<persistable uri="file:/C:/Users/user/Downloads/3조_논리모델링_구윤수정.exerd"/>
+</file>
+<file factoryID="org.eclipse.ui.ide.FileStoreEditorInputFactory" id="com.tomato.exerd.editor.DiagramEditor" name="3조_논리모델링_구윤.exerd" tooltip="C:\Users\user\Downloads\3조_논리모델링_구윤.exerd">
+<persistable uri="file:/C:/Users/user/Downloads/3조_논리모델링_구윤.exerd"/>
+</file>
+<file factoryID="org.eclipse.ui.ide.FileStoreEditorInputFactory" id="com.tomato.exerd.editor.DiagramEditor" name="3조_논리모델링_구윤 (2).exerd" tooltip="C:\Users\user\Downloads\3조_논리모델링_구윤 (2).exerd">
+<persistable uri="file:/C:/Users/user/Downloads/3조_논리모델링_구윤%20(2).exerd"/>
+</file>
+<file factoryID="org.eclipse.ui.ide.FileStoreEditorInputFactory" id="com.tomato.exerd.editor.DiagramEditor" name="3조_논리모델링_보영(영화).exerd" tooltip="C:\Users\user\Downloads\3조_논리모델링_보영(영화).exerd">
+<persistable uri="file:/C:/Users/user/Downloads/3조_논리모델링_보영(영화).exerd"/>
+</file>
+<file factoryID="org.eclipse.ui.part.FileEditorInputFactory" id="com.tomato.exerd.editor.DiagramEditor" name="비디오2.exerd" tooltip="eXERD-Samples/비디오2.exerd">
+<persistable path="/eXERD-Samples/비디오2.exerd"/>
+</file>
+<file factoryID="org.eclipse.ui.ide.FileStoreEditorInputFactory" id="com.tomato.exerd.editor.DiagramEditor" name="3조_논리모델링_합본.exerd" tooltip="C:\Users\user\Downloads\3조_논리모델링_합본.exerd">
+<persistable uri="file:/C:/Users/user/Downloads/3조_논리모델링_합본.exerd"/>
+</file>
+<file factoryID="org.eclipse.ui.ide.FileStoreEditorInputFactory" id="com.tomato.exerd.editor.DiagramEditor" name="3조_논리모델링_쑤정.exerd" tooltip="C:\Users\user\Downloads\3조_논리모델링_쑤정.exerd">
+<persistable uri="file:/C:/Users/user/Downloads/3조_논리모델링_쑤정.exerd"/>
+</file>
+<file factoryID="org.eclipse.ui.ide.FileStoreEditorInputFactory" id="com.tomato.exerd.editor.DiagramEditor" name="3조_논리모델링.exerd" tooltip="C:\Users\user\Downloads\3조_논리모델링.exerd">
+<persistable uri="file:/C:/Users/user/Downloads/3조_논리모델링.exerd"/>
+</file>
+<file factoryID="org.eclipse.ui.part.FileEditorInputFactory" id="com.tomato.exerd.editor.DiagramEditor" name="성적.exerd" tooltip="eXERD-Samples/성적.exerd">
+<persistable path="/eXERD-Samples/성적.exerd"/>
+</file>
+</mruList>
+</workbench>

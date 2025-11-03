@@ -1,0 +1,1454 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <title>리포트</title>
+</head>
+<body>
+<h2>내 스키마의 템플릿</h2>
+<table border="1">
+    <tr>
+        <td colspan="6">회사 (TABLE)</td>
+    </tr>
+    <tr>
+        <td>논리명</td>
+        <td>물리명</td>
+        <td>도메인</td>
+        <td>데이터 타입</td>
+        <td>Not Null</td>
+        <td>설명</td>
+    </tr>
+    <tr>
+        <td>회사번호(PK)</td>
+        <td>COL2</td>
+        <td>N/A</td>
+        <td>N/A</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>회사이름</td>
+        <td>COL</td>
+        <td>N/A</td>
+        <td>N/A</td>
+        <td>N</td>
+        <td>&nbsp;</td>
+    </tr>
+</table>
+<table border="1">
+    <tr>
+        <td colspan="6">회사종류 (TABLE2)</td>
+    </tr>
+    <tr>
+        <td>논리명</td>
+        <td>물리명</td>
+        <td>도메인</td>
+        <td>데이터 타입</td>
+        <td>Not Null</td>
+        <td>설명</td>
+    </tr>
+    <tr>
+        <td>새 컬럼</td>
+        <td>COL</td>
+        <td>N/A</td>
+        <td>N/A</td>
+        <td>N</td>
+        <td>&nbsp;</td>
+    </tr>
+</table>
+<table border="1">
+    <tr>
+        <td colspan="6">서비스 (서비스)</td>
+    </tr>
+    <tr>
+        <td>논리명</td>
+        <td>물리명</td>
+        <td>도메인</td>
+        <td>데이터 타입</td>
+        <td>Not Null</td>
+        <td>설명</td>
+    </tr>
+    <tr>
+        <td>서비스번호(PK)</td>
+        <td>서비스번호</td>
+        <td>정수타입의 숫자</td>
+        <td>NUMBER</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>서비스명</td>
+        <td>서비스명</td>
+        <td>OTT</td>
+        <td>VARCHAR2(50)</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+</table>
+<table border="1">
+    <tr>
+        <td colspan="6">영화 (영화)</td>
+    </tr>
+    <tr>
+        <td>논리명</td>
+        <td>물리명</td>
+        <td>도메인</td>
+        <td>데이터 타입</td>
+        <td>Not Null</td>
+        <td>설명</td>
+    </tr>
+    <tr>
+        <td>영화번호(PK)</td>
+        <td>영화번호</td>
+        <td>정수타입의 숫자</td>
+        <td>NUMBER</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>제목</td>
+        <td>제목</td>
+        <td>영화제목</td>
+        <td>VARCHAR2(150)</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>영어제목</td>
+        <td>영어제목</td>
+        <td>영화영어제목</td>
+        <td>VARCHAR2(100)</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>관객수</td>
+        <td>관객수</td>
+        <td>정수타입의 숫자</td>
+        <td>NUMBER</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>러닝타임</td>
+        <td>러닝타임</td>
+        <td>정수타입의 숫자</td>
+        <td>NUMBER</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>개봉일</td>
+        <td>개봉일</td>
+        <td>날짜</td>
+        <td>DATE</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>시놉시스</td>
+        <td>시놉시스</td>
+        <td>영화줄거리</td>
+        <td>VARCHAR2(2000)</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>등급번호(FK)</td>
+        <td>등급번호</td>
+        <td>정수타입의 숫자</td>
+        <td>NUMBER</td>
+        <td>N</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>국가번호(FK)</td>
+        <td>국가번호</td>
+        <td>정수타입의 숫자</td>
+        <td>NUMBER</td>
+        <td>N</td>
+        <td>&nbsp;</td>
+    </tr>
+</table>
+<table border="1">
+    <tr>
+        <td colspan="6">장르 (tblMGenre)</td>
+    </tr>
+    <tr>
+        <td>논리명</td>
+        <td>물리명</td>
+        <td>도메인</td>
+        <td>데이터 타입</td>
+        <td>Not Null</td>
+        <td>설명</td>
+    </tr>
+    <tr>
+        <td>장르번호(PK)</td>
+        <td>genrenum</td>
+        <td>정수타입의 숫자</td>
+        <td>NUMBER</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>장르명</td>
+        <td>genrename</td>
+        <td>장르</td>
+        <td>VARCHAR2(100)</td>
+        <td>N</td>
+        <td>&nbsp;</td>
+    </tr>
+</table>
+<table border="1">
+    <tr>
+        <td colspan="6">등급 (등급)</td>
+    </tr>
+    <tr>
+        <td>논리명</td>
+        <td>물리명</td>
+        <td>도메인</td>
+        <td>데이터 타입</td>
+        <td>Not Null</td>
+        <td>설명</td>
+    </tr>
+    <tr>
+        <td>등급번호(PK)</td>
+        <td>등급번호</td>
+        <td>정수타입의 숫자</td>
+        <td>NUMBER</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>등급</td>
+        <td>등급</td>
+        <td>연령등급</td>
+        <td>VARCHAR2(50)</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+</table>
+<table border="1">
+    <tr>
+        <td colspan="6">국가 (국가)</td>
+    </tr>
+    <tr>
+        <td>논리명</td>
+        <td>물리명</td>
+        <td>도메인</td>
+        <td>데이터 타입</td>
+        <td>Not Null</td>
+        <td>설명</td>
+    </tr>
+    <tr>
+        <td>국가번호(PK)</td>
+        <td>국가번호</td>
+        <td>정수타입의 숫자</td>
+        <td>NUMBER</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>국가명</td>
+        <td>국가명</td>
+        <td>국가</td>
+        <td>VARCHAR2(100)</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+</table>
+<table border="1">
+    <tr>
+        <td colspan="6">출연 (tblAppear)</td>
+    </tr>
+    <tr>
+        <td>논리명</td>
+        <td>물리명</td>
+        <td>도메인</td>
+        <td>데이터 타입</td>
+        <td>Not Null</td>
+        <td>설명</td>
+    </tr>
+    <tr>
+        <td>출연번호(PK)</td>
+        <td>appernum</td>
+        <td>출연번호</td>
+        <td>NUMBER</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>배역</td>
+        <td>apperrole</td>
+        <td>배우가 맡은 배역</td>
+        <td>VARCHAR2(100)</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>배우번호(FK)</td>
+        <td>actornum</td>
+        <td>배우번호</td>
+        <td>NUMBER</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>영화번호(FK)</td>
+        <td>movieNum</td>
+        <td>정수타입의 숫자</td>
+        <td>NUMBER</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+</table>
+<table border="1">
+    <tr>
+        <td colspan="6">배우 (tblActor)</td>
+    </tr>
+    <tr>
+        <td>논리명</td>
+        <td>물리명</td>
+        <td>도메인</td>
+        <td>데이터 타입</td>
+        <td>Not Null</td>
+        <td>설명</td>
+    </tr>
+    <tr>
+        <td>배우번호(PK)</td>
+        <td>actornum</td>
+        <td>배우번호</td>
+        <td>NUMBER</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>이름</td>
+        <td>actorname</td>
+        <td>배우이름</td>
+        <td>VARCHAR2(100)</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>생년월일</td>
+        <td>actorbirth</td>
+        <td>배우의 생년월일</td>
+        <td>VARCHAR2(50)</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>성별</td>
+        <td>actorgender</td>
+        <td>배우의 성별</td>
+        <td>VARCHAR2(10)</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+</table>
+<table border="1">
+    <tr>
+        <td colspan="6">감독 (감독2)</td>
+    </tr>
+    <tr>
+        <td>논리명</td>
+        <td>물리명</td>
+        <td>도메인</td>
+        <td>데이터 타입</td>
+        <td>Not Null</td>
+        <td>설명</td>
+    </tr>
+    <tr>
+        <td>감독번호(PK)</td>
+        <td>감독 번호</td>
+        <td>숫자</td>
+        <td>NUMBER</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>이름</td>
+        <td>이름</td>
+        <td>이름</td>
+        <td>VARCHAR2(100)</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+</table>
+<table border="1">
+    <tr>
+        <td colspan="6">스탭 (스탭2)</td>
+    </tr>
+    <tr>
+        <td>논리명</td>
+        <td>물리명</td>
+        <td>도메인</td>
+        <td>데이터 타입</td>
+        <td>Not Null</td>
+        <td>설명</td>
+    </tr>
+    <tr>
+        <td>스탭번호(PK)</td>
+        <td>스탭번호</td>
+        <td>숫자</td>
+        <td>NUMBER</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>스탭이름</td>
+        <td>COL</td>
+        <td>사람이름</td>
+        <td>VARCHAR2(30)</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+</table>
+<table border="1">
+    <tr>
+        <td colspan="6">회사 (회사2)</td>
+    </tr>
+    <tr>
+        <td>논리명</td>
+        <td>물리명</td>
+        <td>도메인</td>
+        <td>데이터 타입</td>
+        <td>Not Null</td>
+        <td>설명</td>
+    </tr>
+    <tr>
+        <td>회사번호(PK)</td>
+        <td>4</td>
+        <td>숫자</td>
+        <td>NUMBER</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>회사이름</td>
+        <td>3</td>
+        <td>ex)CJ ENM</td>
+        <td>VARCHAR2(300)</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>종류번호(FK)</td>
+        <td>1</td>
+        <td>숫자</td>
+        <td>NUMBER</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+</table>
+<table border="1">
+    <tr>
+        <td colspan="6">회사종류 (123)</td>
+    </tr>
+    <tr>
+        <td>논리명</td>
+        <td>물리명</td>
+        <td>도메인</td>
+        <td>데이터 타입</td>
+        <td>Not Null</td>
+        <td>설명</td>
+    </tr>
+    <tr>
+        <td>종류번호(PK)</td>
+        <td>1</td>
+        <td>숫자</td>
+        <td>NUMBER</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>종류이름</td>
+        <td>2</td>
+        <td>제작, 배급 등</td>
+        <td>VARCHAR2(100)</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+</table>
+<table border="1">
+    <tr>
+        <td colspan="6">스텝역할 (스탭역ㅎ2)</td>
+    </tr>
+    <tr>
+        <td>논리명</td>
+        <td>물리명</td>
+        <td>도메인</td>
+        <td>데이터 타입</td>
+        <td>Not Null</td>
+        <td>설명</td>
+    </tr>
+    <tr>
+        <td>역할번호(PK)</td>
+        <td>역할번호</td>
+        <td>숫자</td>
+        <td>NUMBER</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>역할이름</td>
+        <td>역할이름</td>
+        <td>제작, 촬영 등</td>
+        <td>VARCHAR2(100)</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+</table>
+<table border="1">
+    <tr>
+        <td colspan="6">관객리뷰 (11111)</td>
+    </tr>
+    <tr>
+        <td>논리명</td>
+        <td>물리명</td>
+        <td>도메인</td>
+        <td>데이터 타입</td>
+        <td>Not Null</td>
+        <td>설명</td>
+    </tr>
+    <tr>
+        <td>관객리뷰번호(PK)</td>
+        <td>1</td>
+        <td>리뷰 번호</td>
+        <td>NUMBER</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>아이디</td>
+        <td>2</td>
+        <td>회원 아이디</td>
+        <td>VARCHAR2(50)</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>리뷰</td>
+        <td>3</td>
+        <td>영화감상평</td>
+        <td>VARCHAR2(1000)</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>작성시간</td>
+        <td>4</td>
+        <td>작성시간(시분초까지)</td>
+        <td>DATE</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>별점</td>
+        <td>5</td>
+        <td>별점</td>
+        <td>VARCHAR2(30)</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>영화번호(FK)</td>
+        <td>6</td>
+        <td>정수타입의 숫자</td>
+        <td>NUMBER</td>
+        <td>N</td>
+        <td>&nbsp;</td>
+    </tr>
+</table>
+<table border="1">
+    <tr>
+        <td colspan="6">전문가리뷰 (1)</td>
+    </tr>
+    <tr>
+        <td>논리명</td>
+        <td>물리명</td>
+        <td>도메인</td>
+        <td>데이터 타입</td>
+        <td>Not Null</td>
+        <td>설명</td>
+    </tr>
+    <tr>
+        <td>전문가리뷰번호(PK)</td>
+        <td>1</td>
+        <td>리뷰번호</td>
+        <td>NUMBER</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>리뷰</td>
+        <td>2</td>
+        <td>리뷰 내용</td>
+        <td>VARCHAR2(1000)</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>별점</td>
+        <td>3</td>
+        <td>별점</td>
+        <td>VARCHAR2(30)</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>전문가번호(FK)</td>
+        <td>4</td>
+        <td>전문가번호</td>
+        <td>NUMBER</td>
+        <td>N</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>영화번호(FK)</td>
+        <td>5</td>
+        <td>정수타입의 숫자</td>
+        <td>NUMBER</td>
+        <td>N</td>
+        <td>&nbsp;</td>
+    </tr>
+</table>
+<table border="1">
+    <tr>
+        <td colspan="6">전문가 (34)</td>
+    </tr>
+    <tr>
+        <td>논리명</td>
+        <td>물리명</td>
+        <td>도메인</td>
+        <td>데이터 타입</td>
+        <td>Not Null</td>
+        <td>설명</td>
+    </tr>
+    <tr>
+        <td>전문가번호(PK)</td>
+        <td>1</td>
+        <td>전문가번호</td>
+        <td>NUMBER</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>전문가이름</td>
+        <td>2</td>
+        <td>평론가 이름(박평식,이동진...)</td>
+        <td>VARCHAR2(100)</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+</table>
+<table border="1">
+    <tr>
+        <td colspan="6">제작 (TABLE3)</td>
+    </tr>
+    <tr>
+        <td>논리명</td>
+        <td>물리명</td>
+        <td>도메인</td>
+        <td>데이터 타입</td>
+        <td>Not Null</td>
+        <td>설명</td>
+    </tr>
+    <tr>
+        <td>제작번호(PK)</td>
+        <td>id</td>
+        <td>N/A</td>
+        <td>N/A</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>영화번호(FK)</td>
+        <td>영화번호</td>
+        <td>정수타입의 숫자</td>
+        <td>NUMBER</td>
+        <td>N</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>감독번호(FK)</td>
+        <td>감독 번호</td>
+        <td>숫자</td>
+        <td>NUMBER</td>
+        <td>N</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>회사번호(FK)</td>
+        <td>4</td>
+        <td>숫자</td>
+        <td>NUMBER</td>
+        <td>N</td>
+        <td>&nbsp;</td>
+    </tr>
+</table>
+<table border="1">
+    <tr>
+        <td colspan="6">스탭참여 (TABLE4)</td>
+    </tr>
+    <tr>
+        <td>논리명</td>
+        <td>물리명</td>
+        <td>도메인</td>
+        <td>데이터 타입</td>
+        <td>Not Null</td>
+        <td>설명</td>
+    </tr>
+    <tr>
+        <td>참여번호(PK)</td>
+        <td>COL</td>
+        <td>N/A</td>
+        <td>N/A</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>제작번호(FK)</td>
+        <td>id</td>
+        <td>N/A</td>
+        <td>N/A</td>
+        <td>N</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>스탭번호(FK)</td>
+        <td>스탭번호</td>
+        <td>숫자</td>
+        <td>NUMBER</td>
+        <td>N</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>역할번호(FK)</td>
+        <td>역할번호</td>
+        <td>숫자</td>
+        <td>NUMBER</td>
+        <td>N</td>
+        <td>&nbsp;</td>
+    </tr>
+</table>
+<table border="1">
+    <tr>
+        <td colspan="6">영화장르 (tblMovieGenre)</td>
+    </tr>
+    <tr>
+        <td>논리명</td>
+        <td>물리명</td>
+        <td>도메인</td>
+        <td>데이터 타입</td>
+        <td>Not Null</td>
+        <td>설명</td>
+    </tr>
+    <tr>
+        <td>영화장르번호(PK)</td>
+        <td>moviegenrenum</td>
+        <td>정수타입의 숫자</td>
+        <td>NUMBER</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>영화번호(FK)</td>
+        <td>movieNum</td>
+        <td>정수타입의 숫자</td>
+        <td>NUMBER</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>장르번호(FK)</td>
+        <td>genrenum</td>
+        <td>정수타입의 숫자</td>
+        <td>NUMBER</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+</table>
+<table border="1">
+    <tr>
+        <td colspan="6">영화서비스 (tblMovieService)</td>
+    </tr>
+    <tr>
+        <td>논리명</td>
+        <td>물리명</td>
+        <td>도메인</td>
+        <td>데이터 타입</td>
+        <td>Not Null</td>
+        <td>설명</td>
+    </tr>
+    <tr>
+        <td>영화서비스번호(PK)</td>
+        <td>movieservice</td>
+        <td>정수타입의 숫자</td>
+        <td>NUMBER</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>서비스번호(FK)</td>
+        <td>serviceNum</td>
+        <td>정수타입의 숫자</td>
+        <td>NUMBER</td>
+        <td>N</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>영화번호(FK)</td>
+        <td>movieNum</td>
+        <td>정수타입의 숫자</td>
+        <td>NUMBER</td>
+        <td>N</td>
+        <td>&nbsp;</td>
+    </tr>
+</table>
+<table border="1">
+    <tr>
+        <td colspan="6">무비 (tblMovie)</td>
+    </tr>
+    <tr>
+        <td>논리명</td>
+        <td>물리명</td>
+        <td>도메인</td>
+        <td>데이터 타입</td>
+        <td>Not Null</td>
+        <td>설명</td>
+    </tr>
+    <tr>
+        <td>영화번호(PK)</td>
+        <td>movieNum</td>
+        <td>정수타입의 숫자</td>
+        <td>NUMBER</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>제목</td>
+        <td>movieTitle</td>
+        <td>영화제목</td>
+        <td>VARCHAR2(150)</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>영어제목</td>
+        <td>movieEngTitle</td>
+        <td>영화영어제목</td>
+        <td>VARCHAR2(100)</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>관객수</td>
+        <td>movieAudience</td>
+        <td>누적관객수</td>
+        <td>NUMBER</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>러닝타임</td>
+        <td>runinning Time</td>
+        <td>런닝타임</td>
+        <td>NUMBER</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>개봉일</td>
+        <td>releaseDate</td>
+        <td>날짜</td>
+        <td>DATE</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>시놉시스</td>
+        <td>synopsis</td>
+        <td>영화줄거리</td>
+        <td>VARCHAR2(2000)</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>국가번호(FK)</td>
+        <td>stateNum</td>
+        <td>정수타입의 숫자</td>
+        <td>NUMBER</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>감독번호(FK)</td>
+        <td>directorNum</td>
+        <td>숫자</td>
+        <td>NUMBER</td>
+        <td>N</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>등급번호(FK)</td>
+        <td>movieRatingNum</td>
+        <td>정수타입의 숫자</td>
+        <td>NUMBER</td>
+        <td>N</td>
+        <td>&nbsp;</td>
+    </tr>
+</table>
+<table border="1">
+    <tr>
+        <td colspan="6">감독 (tblDirector)</td>
+    </tr>
+    <tr>
+        <td>논리명</td>
+        <td>물리명</td>
+        <td>도메인</td>
+        <td>데이터 타입</td>
+        <td>Not Null</td>
+        <td>설명</td>
+    </tr>
+    <tr>
+        <td>감독번호(PK)</td>
+        <td>directorNum</td>
+        <td>숫자</td>
+        <td>NUMBER</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>이름</td>
+        <td>directorName</td>
+        <td>이름</td>
+        <td>VARCHAR(100)</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+</table>
+<table border="1">
+    <tr>
+        <td colspan="6">연령등급 (tblRating)</td>
+    </tr>
+    <tr>
+        <td>논리명</td>
+        <td>물리명</td>
+        <td>도메인</td>
+        <td>데이터 타입</td>
+        <td>Not Null</td>
+        <td>설명</td>
+    </tr>
+    <tr>
+        <td>등급번호(PK)</td>
+        <td>movieRatingNum</td>
+        <td>정수타입의 숫자</td>
+        <td>NUMBER</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>등급</td>
+        <td>rating</td>
+        <td>연령등급</td>
+        <td>VARCHAR2(50)</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+</table>
+<table border="1">
+    <tr>
+        <td colspan="6">영화OTT (tblService)</td>
+    </tr>
+    <tr>
+        <td>논리명</td>
+        <td>물리명</td>
+        <td>도메인</td>
+        <td>데이터 타입</td>
+        <td>Not Null</td>
+        <td>설명</td>
+    </tr>
+    <tr>
+        <td>서비스번호(PK)</td>
+        <td>serviceNum</td>
+        <td>정수타입의 숫자</td>
+        <td>NUMBER</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>서비스명</td>
+        <td>service</td>
+        <td>OTT</td>
+        <td>VARCHAR(50)</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+</table>
+<table border="1">
+    <tr>
+        <td colspan="6">제작국가 (tblMovieCountry)</td>
+    </tr>
+    <tr>
+        <td>논리명</td>
+        <td>물리명</td>
+        <td>도메인</td>
+        <td>데이터 타입</td>
+        <td>Not Null</td>
+        <td>설명</td>
+    </tr>
+    <tr>
+        <td>국가번호(PK)</td>
+        <td>countryNum</td>
+        <td>정수타입의 숫자</td>
+        <td>NUMBER</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>국가명</td>
+        <td>country</td>
+        <td>국가</td>
+        <td>VARCHAR(100)</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+</table>
+<table border="1">
+    <tr>
+        <td colspan="6">관객리뷰 (tblAudienceReview)</td>
+    </tr>
+    <tr>
+        <td>논리명</td>
+        <td>물리명</td>
+        <td>도메인</td>
+        <td>데이터 타입</td>
+        <td>Not Null</td>
+        <td>설명</td>
+    </tr>
+    <tr>
+        <td>관객리뷰번호(PK)</td>
+        <td>audienceReviewNum</td>
+        <td>리뷰 번호</td>
+        <td>NUMBER</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>아이디</td>
+        <td>audienceID</td>
+        <td>회원 아이디</td>
+        <td>VARCHAR2(50)</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>리뷰</td>
+        <td>audienceReview</td>
+        <td>영화감상평</td>
+        <td>VARCHAR2(1000)</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>작성시간</td>
+        <td>audiencetReviewTime</td>
+        <td>작성시간(시분초까지)</td>
+        <td>DATE</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>별점</td>
+        <td>audienceStar</td>
+        <td>별점</td>
+        <td>VARCHAR2(30)</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>영화번호(FK)</td>
+        <td>movieNum</td>
+        <td>정수타입의 숫자</td>
+        <td>NUMBER</td>
+        <td>N</td>
+        <td>&nbsp;</td>
+    </tr>
+</table>
+<table border="1">
+    <tr>
+        <td colspan="6">전문가리뷰 (tblExpertReview)</td>
+    </tr>
+    <tr>
+        <td>논리명</td>
+        <td>물리명</td>
+        <td>도메인</td>
+        <td>데이터 타입</td>
+        <td>Not Null</td>
+        <td>설명</td>
+    </tr>
+    <tr>
+        <td>전문가리뷰번호(PK)</td>
+        <td>expertReviewNum</td>
+        <td>리뷰번호</td>
+        <td>NUMBER</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>리뷰</td>
+        <td>expertReview</td>
+        <td>리뷰 내용</td>
+        <td>VARCHAR2(1000)</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>별점</td>
+        <td>expertStar</td>
+        <td>별점</td>
+        <td>VARCHAR2(30)</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>전문가번호(FK)</td>
+        <td>expertNum</td>
+        <td>전문가번호</td>
+        <td>NUMBER</td>
+        <td>N</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>영화번호(FK)</td>
+        <td>movieNum</td>
+        <td>정수타입의 숫자</td>
+        <td>NUMBER</td>
+        <td>N</td>
+        <td>&nbsp;</td>
+    </tr>
+</table>
+<table border="1">
+    <tr>
+        <td colspan="6">전문가 (tblExpert)</td>
+    </tr>
+    <tr>
+        <td>논리명</td>
+        <td>물리명</td>
+        <td>도메인</td>
+        <td>데이터 타입</td>
+        <td>Not Null</td>
+        <td>설명</td>
+    </tr>
+    <tr>
+        <td>전문가번호(PK)</td>
+        <td>expertNum</td>
+        <td>전문가번호</td>
+        <td>NUMBER</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>전문가이름</td>
+        <td>expertName</td>
+        <td>평론가 이름(박평식,이동진...)</td>
+        <td>VARCHAR2(100)</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+</table>
+<table border="1">
+    <tr>
+        <td colspan="6">영화3 (영화2)</td>
+    </tr>
+    <tr>
+        <td>논리명</td>
+        <td>물리명</td>
+        <td>도메인</td>
+        <td>데이터 타입</td>
+        <td>Not Null</td>
+        <td>설명</td>
+    </tr>
+    <tr>
+        <td>영화번호(PK)</td>
+        <td>영화번호</td>
+        <td>정수타입의 숫자</td>
+        <td>NUMBER</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>제목</td>
+        <td>제목</td>
+        <td>영화제목</td>
+        <td>VARCHAR2(150)</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>영어제목</td>
+        <td>영어제목</td>
+        <td>영화영어제목</td>
+        <td>VARCHAR2(100)</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>관객수</td>
+        <td>관객수</td>
+        <td>정수타입의 숫자</td>
+        <td>NUMBER</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>러닝타임</td>
+        <td>러닝타임</td>
+        <td>정수타입의 숫자</td>
+        <td>NUMBER</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>개봉일</td>
+        <td>개봉일</td>
+        <td>날짜</td>
+        <td>DATE</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>시놉시스</td>
+        <td>시놉시스</td>
+        <td>영화줄거리</td>
+        <td>VARCHAR2(2000)</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>등급번호</td>
+        <td>등급번호</td>
+        <td>정수타입의 숫자</td>
+        <td>NUMBER</td>
+        <td>N</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>국가번호</td>
+        <td>국가번호</td>
+        <td>정수타입의 숫자</td>
+        <td>NUMBER</td>
+        <td>N</td>
+        <td>&nbsp;</td>
+    </tr>
+</table>
+<table border="1">
+    <tr>
+        <td colspan="6">스탭이름 (tblStaffName)</td>
+    </tr>
+    <tr>
+        <td>논리명</td>
+        <td>물리명</td>
+        <td>도메인</td>
+        <td>데이터 타입</td>
+        <td>Not Null</td>
+        <td>설명</td>
+    </tr>
+    <tr>
+        <td>스탭이름번호(PK)</td>
+        <td>staffNameNum</td>
+        <td>숫자</td>
+        <td>NUMBER</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>스탭이름</td>
+        <td>staffName</td>
+        <td>사람이름</td>
+        <td>VARCHAR2(100)</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+</table>
+<table border="1">
+    <tr>
+        <td colspan="6">회사이름 (tblCompanyName )</td>
+    </tr>
+    <tr>
+        <td>논리명</td>
+        <td>물리명</td>
+        <td>도메인</td>
+        <td>데이터 타입</td>
+        <td>Not Null</td>
+        <td>설명</td>
+    </tr>
+    <tr>
+        <td>회사번호(PK)</td>
+        <td>companyNum</td>
+        <td>숫자</td>
+        <td>NUMBER</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>회사이름</td>
+        <td>companyName</td>
+        <td>ex)CJ ENM</td>
+        <td>VARCHAR2(300)</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+</table>
+<table border="1">
+    <tr>
+        <td colspan="6">회사종류 (tblCompanyType)</td>
+    </tr>
+    <tr>
+        <td>논리명</td>
+        <td>물리명</td>
+        <td>도메인</td>
+        <td>데이터 타입</td>
+        <td>Not Null</td>
+        <td>설명</td>
+    </tr>
+    <tr>
+        <td>회사종류번호(PK)</td>
+        <td>companyTypeNum</td>
+        <td>숫자</td>
+        <td>NUMBER</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>회사종류이름</td>
+        <td>companyTypeName</td>
+        <td>제작, 배급 등</td>
+        <td>VARCHAR2(100)</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+</table>
+<table border="1">
+    <tr>
+        <td colspan="6">스텝역할 (tblStaffRoles)</td>
+    </tr>
+    <tr>
+        <td>논리명</td>
+        <td>물리명</td>
+        <td>도메인</td>
+        <td>데이터 타입</td>
+        <td>Not Null</td>
+        <td>설명</td>
+    </tr>
+    <tr>
+        <td>스탭역할번호(PK)</td>
+        <td>staffRolesNum</td>
+        <td>숫자</td>
+        <td>NUMBER</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>스탭역할이름</td>
+        <td>staffRoles</td>
+        <td>제작, 촬영 등</td>
+        <td>VARCHAR2(100)</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+</table>
+<table border="1">
+    <tr>
+        <td colspan="6">회사목록 (tblCompany)</td>
+    </tr>
+    <tr>
+        <td>논리명</td>
+        <td>물리명</td>
+        <td>도메인</td>
+        <td>데이터 타입</td>
+        <td>Not Null</td>
+        <td>설명</td>
+    </tr>
+    <tr>
+        <td>회사목록번호(PK)</td>
+        <td>produceNum</td>
+        <td>정수타입의 숫자</td>
+        <td>NUMBER</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>영화번호(FK)</td>
+        <td>movieNum</td>
+        <td>정수타입의 숫자</td>
+        <td>NUMBER</td>
+        <td>N</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>회사번호(FK)</td>
+        <td>companyNum</td>
+        <td>숫자</td>
+        <td>NUMBER</td>
+        <td>N</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>회사종류번호(FK)</td>
+        <td>companyTypeNum</td>
+        <td>숫자</td>
+        <td>NUMBER</td>
+        <td>N</td>
+        <td>&nbsp;</td>
+    </tr>
+</table>
+<table border="1">
+    <tr>
+        <td colspan="6">스탭 (tblMovieStaff)</td>
+    </tr>
+    <tr>
+        <td>논리명</td>
+        <td>물리명</td>
+        <td>도메인</td>
+        <td>데이터 타입</td>
+        <td>Not Null</td>
+        <td>설명</td>
+    </tr>
+    <tr>
+        <td>스탭번호(PK)</td>
+        <td>staffNum</td>
+        <td>숫자</td>
+        <td>NUMBER</td>
+        <td>Y</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>영화번호(FK)</td>
+        <td>movieNum</td>
+        <td>정수타입의 숫자</td>
+        <td>NUMBER</td>
+        <td>N</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>스탭이름번호(FK)</td>
+        <td>staffNameNum</td>
+        <td>숫자</td>
+        <td>NUMBER</td>
+        <td>N</td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>스탭역할번호(FK)</td>
+        <td>staffRolesNum</td>
+        <td>숫자</td>
+        <td>NUMBER</td>
+        <td>N</td>
+        <td>&nbsp;</td>
+    </tr>
+</table>
+</body>
+</html>
